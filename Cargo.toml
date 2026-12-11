@@ -22,11 +22,11 @@ path = "src/main.rs"
 anyhow = "1.0.104"
 cpal = "0.18.2"
 crossbeam-channel = "0.5.17"
-eframe = { version = "0.37.0", features = ["persistence"] }
+eframe = { version = "0.38.0", features = ["persistence"] }
 # Only to turn on egui's monochrome symbol fonts (egui 0.37 no longer embeds them by default): the
 # buttons' symbols stay monochrome instead of falling back to the system's colour emoji. Same version as
 # eframe; Dependabot bumps both together.
-egui = { version = "0.37.0", features = ["monochrome_emoji_fonts"] }
+egui = { version = "0.38.0", features = ["monochrome_emoji_fonts"] }
 env_logger = "0.11.11"
 # Localization: Project Fluent through i18n-embed (the .ftl files are embedded in the executable, and
 # `fl!` checks every message id against the English file at compile time), numbers formatted by ICU4X
